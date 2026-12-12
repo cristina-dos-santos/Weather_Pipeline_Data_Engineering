@@ -6,6 +6,9 @@ dist/
 wheels/
 *.egg-info
 
+dags/__pycache__/
+logs/
+
 # Virtual environments
 .venv
 

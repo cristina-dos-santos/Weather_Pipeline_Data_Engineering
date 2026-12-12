@@ -5,7 +5,7 @@ import json
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 
-def extract_data(url:str) -> list:
+def extract_data_api(url:str) -> list:
     response = requests.get(url)
     data = response.json()
 

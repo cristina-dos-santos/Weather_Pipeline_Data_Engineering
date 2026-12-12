@@ -3,8 +3,7 @@ import pandas as pd
 import logging
 import json
 
-logging.basicConfig(level=logging.INFO, format=
-'%(asctime)s - %(levelname)s - %(message)s')
+logging.basicConfig(level=logging.INFO, format = '%(asctime)s - %(levelname)s - %(message)s')
 
 path_name = Path(__file__).parent.parent / 'data' / 'weather_data.json'
 columns_names_to_drop = ['weather', 'weather_icon', 'sys.type']
